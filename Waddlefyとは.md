@@ -43,7 +43,7 @@ Waddlefyは下記のような構成にしました。
 
 #### 構成図
 
-![waddlefy_structure](https://github.com/HillTopTRPG/waddlefy/assets/43413218/7cc03d44-c1c6-48e5-9bc9-3dcf4bef0c06)
+![waddlefy_structure](https://github.com/HillTopTRPG/waddlefy/blob/images/images/waddlefy_structure.png)
 
 構成図は[CloudCraft](https://www.cloudcraft.co/)で作成しました。
 
