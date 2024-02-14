@@ -10,6 +10,8 @@ Waddlefy(ワドルフィ)はTRPGオンラインセッションの進行を支援
 2023年11月20日 に [v.1.0.0](https://github.com/HillTopTRPG/waddlefy/releases/tag/v.1.0.0) をリリースしました。  
 以降のアップデート内容は [リリースノート](https://github.com/HillTopTRPG/waddlefy/releases) をご覧ください。
 
+[![GitHub Sponsors](https://img.shields.io/github/sponsors/HillTopTRPG?logo=github&label=%E3%82%B9%E3%83%9D%E3%83%B3%E3%82%B5%E3%83%BC)](https://github.com/sponsors/HillTopTRPG)
+
 # 対応デバイス
 ブラウザがGoogle Chromeならパソコン、スマホ、タブレットどれでも使えます。  
 画面の大きさは正義なのでパソコン推奨ですが、画面が小さいことによる不便さを無視したらスマホ、タブレットでも使えるといった感じです。  
