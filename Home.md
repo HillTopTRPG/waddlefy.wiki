@@ -5,7 +5,7 @@ Waddlefy(ワドルフィ)はTRPGオンラインセッションの進行を支援
 メインとなる他のTRPGオンラインセッションツールでビジュアル的な映え要素により集中できるように、  
 管理が大変なデータの整理・表現・共有に特化したツールとして開発しています。  
  
-ご利用: [https://waddlefy.com](https://waddlefy.com)
+ご利用: [https://waddlefy.net](https://waddlefy.net)
 
 2023年11月20日 に [v.1.0.0](https://github.com/HillTopTRPG/waddlefy/releases/tag/v.1.0.0) をリリースしました。  
 以降のアップデート内容は [リリースノート](https://github.com/HillTopTRPG/waddlefy/releases) をご覧ください。
